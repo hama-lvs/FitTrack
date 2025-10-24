@@ -23,4 +23,8 @@ plugins {
     id("org.jetbrains.kotlin.android") version "2.1.0" apply false
 }
 
+// Standard Flutter project configuration
 include(":app")
+
+// Set the build directory in the build.gradle files instead
+// to avoid issues with settings.gradle.kts
